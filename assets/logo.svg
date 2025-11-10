@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80" role="img" aria-label="Velvix Technology logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="100%" stop-color="#00bfff"/>
+    </linearGradient>
+    <!--
+      NOTE: This SVG uses the font-family 'Alentra Stencil'.
+      To have this render exactly, install the font on your system
+      or place a webfont file at assets/fonts/AlentraStencil.woff2 and
+      add an @font-face rule in your CSS (example added to css/style.css).
+    -->
+    <style>
+      /* Use Alentra Stencil if available; fall back to Poppins / system sans */
+      .t{font:700 32px 'Alentra Stencil', 'Poppins', sans-serif; fill:url(#g);} 
+      .s{font:600 14px 'Alentra Stencil', 'Poppins', sans-serif; fill:#9fb;}
+    </style>
+  </defs>
+  <rect width="300" height="80" rx="10" ry="10" fill="transparent" />
+  <text x="12" y="44" class="t">Velvix</text>
+  <text x="12" y="64" class="s">Technology</text>
+</svg>
